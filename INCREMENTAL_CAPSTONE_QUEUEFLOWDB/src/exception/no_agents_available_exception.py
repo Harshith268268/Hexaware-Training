@@ -1,0 +1,2 @@
+class NoAgentsAvailableException(Exception):
+    pass
